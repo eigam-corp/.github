@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-claro.png">
-    <img alt="Eigam: seu dinheiro, numa conversa. O assistente financeiro que responde, acompanha e avisa, direto no seu WhatsApp." src="assets/banner-escuro.png">
+    <img alt="Eigam: suas finanças, a uma pergunta de distância. Pergunte sobre saldos, gastos e movimentações no WhatsApp, no Telegram ou na web." src="assets/banner-escuro.png">
   </picture>
 </a>
 
@@ -31,7 +31,7 @@ todas as contas e o que vem pela frente.
 </p>
 <p align="center">
   <img alt="Avisos antes do aperto: o Eigam acompanha o ritmo dos gastos e avisa a tempo." src="assets/recurso-avisos.png" width="49%">
-  <img alt="Resumos no seu ritmo: peça um resumo semanal ou mensal e receba sem precisar lembrar." src="assets/recurso-resumos.png" width="49%">
+  <img alt="Resumos no seu ritmo: o que entrou, o que saiu e o que mudou na semana e no mês." src="assets/recurso-resumos.png" width="49%">
 </p>
 
 ## Como funciona
@@ -59,7 +59,7 @@ com o valor que importa em destaque.
 <br>
 
 <a href="https://eigam.com.br">
-  <img alt="Seu dinheiro, numa conversa. eigam.com.br · contato@eigam.com.br" src="assets/rodape.png">
+  <img alt="Suas finanças, a uma pergunta de distância. eigam.com.br · contato@eigam.com.br" src="assets/rodape.png">
 </a>
 
 <p align="center">
